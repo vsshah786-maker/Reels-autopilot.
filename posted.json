@@ -427,6 +427,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261130",
+      "type": "illustrated",
+      "lang": "hi",
+      "hook": "मेरी किताब का हर पन्ना ख़ास है, तुझे जो समझ न आए, वो चैप्टर छोड़ दे।",
+      "date": "2026-11-30T03:44+05:30",
+      "instagram": "17918204796281610",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
