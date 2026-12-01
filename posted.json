@@ -440,6 +440,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261201",
+      "type": "illustrated",
+      "lang": "gu",
+      "hook": "મારી સાથે રમત રમતા પહેલા, તમારું લેવલ ચેક કરી લેજો!",
+      "date": "2026-12-01T11:30+05:30",
+      "instagram": "18186905503442250",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
