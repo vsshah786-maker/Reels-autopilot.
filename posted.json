@@ -453,6 +453,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261202",
+      "type": "illustrated",
+      "lang": "en",
+      "hook": "Sitting in a towel for 45 minutes, staring at the wall, calling it getting ready.",
+      "date": "2026-12-02T18:47+05:30",
+      "instagram": "18104136524415187",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
