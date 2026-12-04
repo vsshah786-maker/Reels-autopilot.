@@ -479,6 +479,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261205",
+      "type": "illustrated",
+      "lang": "gu",
+      "hook": "રસ્તામાં કોઈ ઓળખીતું દેખાય, એટલે અચાનક ફોન માં જોવાનું નાટક શરૂ!",
+      "date": "2026-12-05T04:11+05:30",
+      "instagram": "18121146338119338",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
