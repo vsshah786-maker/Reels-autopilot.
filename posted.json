@@ -492,6 +492,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261206",
+      "type": "illustrated",
+      "lang": "en",
+      "hook": "Leaving home gets harder every time, no matter how grown-up you get.",
+      "date": "2026-12-06T03:56+05:30",
+      "instagram": "18396589837224052",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
