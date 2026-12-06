@@ -505,6 +505,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261207",
+      "type": "illustrated",
+      "lang": "hinglish",
+      "hook": "Hostel ke room mein akele rote waqt, sirf maa ki aawaz hi ghar lagti hai.",
+      "date": "2026-12-07T03:57+05:30",
+      "instagram": "18167444578537803",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
