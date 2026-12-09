@@ -531,6 +531,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261209",
+      "type": "illustrated",
+      "lang": "gu",
+      "hook": "હવે તકલીફ થાય ત્યારે રડાતું નથી, બસ ચૂપચાપ બારી બહાર જોઈ લેવાય છે.",
+      "date": "2026-12-09T06:54+05:30",
+      "instagram": "17974951083188498",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
