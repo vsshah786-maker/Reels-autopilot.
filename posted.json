@@ -570,6 +570,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261212",
+      "type": "illustrated",
+      "lang": "hi",
+      "hook": "चाहे कितने भी नए लोग मिल जाएँ, मेरी हर खुशख़बरी का पहला हक़ सिर्फ़ तेरा है।",
+      "date": "2026-12-12T13:18+05:30",
+      "instagram": "17921839137263447",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
