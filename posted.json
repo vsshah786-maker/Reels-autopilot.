@@ -583,6 +583,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261213",
+      "type": "illustrated",
+      "lang": "gu",
+      "hook": "મળવાનું ભલે મહિને એકવાર થાય, પણ વાતો ખૂટે નહીં ને સમય ઓછો જ પડે.",
+      "date": "2026-12-13T11:32+05:30",
+      "instagram": "18122269063799672",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
