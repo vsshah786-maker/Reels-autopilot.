@@ -636,6 +636,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261217",
+      "type": "illustrated",
+      "lang": "gu",
+      "hook": "તારું નામ સાંભળતાં જ, ચહેરા પર અમસ્તા જ સ્માઈલ આવી જાય છે.",
+      "date": "2026-12-17T04:14+05:30",
+      "instagram": "18229244404343759",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
