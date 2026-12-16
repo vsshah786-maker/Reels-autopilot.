@@ -623,6 +623,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261216",
+      "type": "illustrated",
+      "lang": "hi",
+      "hook": "दूर रहकर ही पता चला, तेरे बिना दिन अधूरा है。",
+      "date": "2026-12-16T12:57+05:30",
+      "instagram": "18058697738813259",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
