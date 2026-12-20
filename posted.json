@@ -675,6 +675,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261221",
+      "type": "illustrated",
+      "lang": "gu",
+      "hook": "દુનિયા પૂછે છે \"કેમ છે?\", બસ એક મમ્મી જ પૂછે છે \"આજે બહુ થાકી ગઈ ને બેટા?",
+      "date": "2026-12-21T00:58+05:30",
+      "instagram": "18164764951446984",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
