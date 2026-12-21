@@ -688,6 +688,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261222",
+      "type": "illustrated",
+      "lang": "en",
+      "hook": "I am finally choosing myself, and the guilt is finally fading.",
+      "date": "2026-12-22T04:12+05:30",
+      "instagram": "18133691701847576",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
