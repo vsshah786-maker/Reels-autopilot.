@@ -714,6 +714,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261224",
+      "type": "illustrated",
+      "lang": "hi",
+      "hook": "सबका ख़याल रखते-रखते, अब ख़ुद का हाथ थामना सीख लिया।",
+      "date": "2026-12-24T02:21+05:30",
+      "instagram": "18484254736138430",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
