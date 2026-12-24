@@ -727,6 +727,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261225",
+      "type": "illustrated",
+      "lang": "gu",
+      "hook": "બધાને ખુશ રાખવાના ચક્કરમાં, હવે મેં મારી ખુશી ભૂલવાનું છોડી દીધું છે.",
+      "date": "2026-12-25T02:17+05:30",
+      "instagram": "18392397163236911",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
