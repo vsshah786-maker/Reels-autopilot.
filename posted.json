@@ -753,6 +753,19 @@
         "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
       ],
       "success": true
+    },
+    {
+      "topic_id": "line-ai-20261227",
+      "type": "illustrated",
+      "lang": "hinglish",
+      "hook": "Pehle duniya ko impress karna tha, ab bas apne aap se wafaadar rehna hai.",
+      "date": "2026-12-27T01:04+05:30",
+      "instagram": "18089327939709095",
+      "youtube": null,
+      "errors": [
+        "youtube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
+      ],
+      "success": true
     }
   ]
 }
